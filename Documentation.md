@@ -29,7 +29,7 @@ When it comes to building a pattern library, it will be built from scratch witho
 Agile workflow is the design process that will be used to create a pattern library. The reason agile was chosen is that it is an iteration process that allows tasks to be set and have a fixed timeframe to be completed in. This can allow for high-quality work to be completed in a quick timeframe. Due to agile being based on time, the iteration process is methodical, and each interaction is as broad as the time it takes to complete the task. 
 The iteration that will be followed will be Requirements, Development, Testing, Delivery, and Feedback,  by following this flow it task will be completed and then follow onto the next task until reaching the end of the flow; if the process goes round and negative feedback is received, the process will start again by completing those new requirements, developing them and so forth.  
 
-
+![Design Process](https://github.com/ReeceEvans/patternlibrary/blob/master/images/designprocess.png)
  
 # **TEST PLAN/PROCESS**
 
