@@ -87,7 +87,7 @@ After looking at multiple different buttons to design, the buttons that were cho
  
 ## JUMBOTRON 
 
-The jumbotron that has been created can be used for multiple different things such as a ‘find out more’ section or a newsletter. The jumbotron provided emphasis on the particular elements in order to get the users attention. Within the jumbotron, for the headers, a <h1> tag is used and for text, a <p> tag is used. To allow the user to input their email, a <input> field is used, within this code <input type=”text”> and <input type=”submit”> are used. Following from this, to submit the information a button is used. 
+The jumbotron that has been created can be used for multiple different things such as a ‘find out more’ section or a newsletter. The jumbotron provided emphasis on the particular elements in order to get the users attention. Within the jumbotron, for the headers, a < h1 > tag is used and for text, a < p > tag is used. To allow the user to input their email, a < input > field is used, within this code < input type = ”text” > and < input type = ”submit” > are used. Following from this, to submit the information a button is used. 
 
 ![Jumbotron](https://github.com/ReeceEvans/patternlibrary/blob/master/images/jumbotron.png)
 
