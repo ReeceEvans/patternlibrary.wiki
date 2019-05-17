@@ -57,11 +57,14 @@ As well as this, the pattern library will be created so that it features a respo
 Before the pattern library can be implemented, it is essential that the layout is designed. Since users will be following the documentation; it is vital that the design is understandable, clear and consistent throughout. The designs produced to show how the layout of the content will look and what content will be included within the document.
 
 For the creation of the pattern library, wireframes were created first to show how the design would look and ensure that the layout is consistent. Within the wireframe, the documentation of how to use pattern library is shown, the design of these features how to set up the document. The sketch below shows the basic outline of how this page will look, this is the initial layout and structure that will be used throughout the pattern library. Since the library doesn’t feature many elements currently, it has been designed to feature how to set up the document and then links to the different components.
+
+![Home Wireframe - Initial Design](https://github.com/ReeceEvans/patternlibrary/blob/master/images/mainwireframe.png)
  
 Since the navigation of the document only needs to feature a few links, it has been created to have side navigation, the user will be able to use the side navigation that has been created. If further development was to happen due to multiple new components needing to be added to the library, there would be two methods to allow this; this would be either having the homepage featuring all the different components in boxes with a corresponding image or by creating the side navigation to have the extra components added and then dropdowns could be added to keep the design functional and easy to understand. 
 
 After designing both the main structure and the navigation, the elements that were needed just need to be designed, the main element that needed to be designed was the buttons due to their being 6 different buttons being designed, these buttons were created to fit the theme of the site. The image below shows the buttons that were created.
 
+![Button Wireframes](https://github.com/ReeceEvans/patternlibrary/blob/master/images/Screen%20Shot%202019-05-17%20at%201.02.52%20PM.png)
  
 **# IMPLEMENTATION**
 
@@ -69,28 +72,41 @@ Below we can see the final designed elements that were created for the pattern l
 
 ## NAVIGATION 
 For navigation, a horizontal navigation has been created. The navigation has been created to scale for smaller screens and has hover applied to give the users feedback of the element they are currently on. For the styling, <li> was used to change the colours of the nav and a .active class was used to display the page that the user is currently on in a different colour.
+
+![Navigation Bar](https://github.com/ReeceEvans/patternlibrary/blob/master/images/navigationbar.png)
  
 ## STATIC HEADER 
 For the header, a hero image was created. Within this image, it is styled using CSS and has been created to have 100% so that it spans the entire page and has the ability to scale for other screen sizes.
+
+![Hero Image ](https://github.com/ReeceEvans/patternlibrary/blob/master/images/hero.png)
  
 ## BUTTONS 
 After looking at multiple different buttons to design, the buttons that were chosen were the six that I felt best matched each other, the buttons have a variety of different styles for multiple different needs. The buttons were created to have fil, no fill, rounded, outlined or animated. The button is styled to have a border and be filled, upon styling outline, fill, etc can be added by using .filled for example.
+
+![Buttons](https://github.com/ReeceEvans/patternlibrary/blob/master/images/Buttons.png)
  
 ## JUMBOTRON 
 
 The jumbotron that has been created can be used for multiple different things such as a ‘find out more’ section or a newsletter. The jumbotron provided emphasis on the particular elements in order to get the users attention. Within the jumbotron, for the headers, a <h1> tag is used and for text, a <p> tag is used. To allow the user to input their email, a <input> field is used, within this code <input type=”text”> and <input type=”submit”> are used. Following from this, to submit the information a button is used. 
 
+![Jumbotron](https://github.com/ReeceEvans/patternlibrary/blob/master/images/jumbotron.png)
+
 ## FOOTER 
 
 The footer has been created to have three different <divs> were the .column class is used in order to separate the columns. Due to having this column class, the users will be able to have as main columns as needed. In this example, the footer has the ability to have links, social icons (from font awesome) and text. 
 
+![Footer](https://github.com/ReeceEvans/patternlibrary/blob/master/images/footer.png)
+
 ## CONTACT FORM
 
 For the contact form, it was created within a container and then set to span the width of that container, upon rescaling the form will resize for smaller devices. The form has two inputs types for “type=’text’” and a <textarea id="subject" to allow the user to type in their names and the subject of the particular message. Once the details have all been entered, a submit button has been used.
-  
-# EXPERIMENTATION
+
+![](https://github.com/ReeceEvans/patternlibrary/blob/master/images/contactform.png)
+
 
 # CONCLUSION
 After the finishing of the library, it is vital that the library is tested to ensure there are no faults. To test this, I gathered three participants to answer a couple of questions. The results of this testing are shown below:
+
+![Test Plan](https://github.com/ReeceEvans/patternlibrary/blob/master/images/Screen%20Shot%202019-05-17%20at%201.05.40%20PM.png)
  
 From the results, we can see that the users didn’t have any problems when it came to downloading the pattern library and all the individuals stated that it was easy to understand. Some of the users had requested that there were more components, one individual said that they would of like to have seen some JavaScript components whereas another said they would like to see more navigation types especially some for mobile. When it came to whether the individuals had found anything they didn’t like, one user said that it could have a better layout. 
