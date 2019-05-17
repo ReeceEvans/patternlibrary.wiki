@@ -1,3 +1,9 @@
+# Download this pattern library here:
+https://reeceevans.github.io/patternlibrary/index.html 
+
+# View repository here: 
+https://github.com/ReeceEvans/patternlibrary
+
 # **Introduction**
 
 Pattern library or commonly known as a framework has a focus on the interface design and feature multiple design elements that are created in order to be reused throughout the website. the different design elements that pattern libraries typically feature are Buttons, Navigation menus, Images, Galleries, Sliders, Headers / Footers, and Hero Elements.  Pattern libraries document all of these different elements and define how they look, behave and are coded. The main purpose of the library is to create consistent websites that are easy to maintain.
